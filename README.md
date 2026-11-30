@@ -322,6 +322,68 @@ Examples:
 | Examples | Driver, Monitor | Sequence, Transaction |
 
 
+📚 UVM Database 
+UVM provides two important databases to share information between components.
+
+
+1. 🔵 UVM Configuration Database (uvm_config_db)
+Definition: Used to pass configuration information between UVM components.
+
+Syntax:
+
+// SET
+uvm_config_db #(int)::set(this, "*", "NUM", 10);
+
+// GET
+uvm_config_db #(int)::get(this, "", "NUM", num);
+
+Important Methods:
+- set() – Store information.
+- get() – Retrieve information.
+Applications:
+- 🔌 Virtual Interface
+- 🔢 Integer values
+- ⚙️ Configuration objects
+- 🏷️ Agent configuration
+- 🔄 Component configuration
+
+
+2. 🟢 UVM Resource Database (uvm_resource_db)
+Definition: Used to store and retrieve shared resources using scope and name.
+
+Syntax:
+// SET
+uvm_resource_db #(int)::set(
+  "GLOBAL", "NUM", 10
+);
+
+// GET
+uvm_resource_db #(int)::read_by_name(
+  "GLOBAL", "NUM", num, this
+);
+
+Important Methods:
+- set() – Store resource.
+- read_by_name() – Retrieve resource by name.
+- read_by_type() – Retrieve resource by type.
+- write_by_name() – Update resource by name.
+- write_by_type() – Update resource by type.
+- get_by_name() – Retrieve resource handle by name.
+
+⚔️ Difference
+
+| Feature | Config DB | Resource DB |
+|---|---|---|
+| Purpose | Configuration | Resource sharing |
+| Scope | Component hierarchy | Resource scope |
+| set() | ✅ | ✅ |
+| get() | ✅ | Different read methods |
+| Virtual interface | ✅ | ✅ |
+| Integer | ✅ | ✅ |
+| Configuration object | ✅ | ✅ |
+
+
+
 
 
 
