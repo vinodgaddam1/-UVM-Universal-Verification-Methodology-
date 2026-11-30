@@ -284,6 +284,43 @@ Remember:
 - 🔄 uvm_sequence = Generates and sends transactions.
 
 
+# 🧩 UVM Components
+UVM components are the building blocks of a UVM testbench. They extend the uvm_component class.
+1. 🏗️ What is a UVM Component?
+A component is a class that represents a permanent part of the verification environment.
+
+Examples:
+- 🧪 Test
+- 🏠 Environment (ENV)
+- 🤖 Agent
+- 🚗 Driver
+- 👀 Monitor
+- 🔄 Sequencer
+- 📊 Scoreboard
+- 📈 Coverage Collector
+
+⚙️ Important Features
+
+| Feature | Description |
+|---|---|
+| 🏗️ Hierarchy | Parent-child relationship |
+| ⏱️ Phases | Build, Connect, Run, Report |
+| 🏷️ Factory | Component registration |
+| 🔌 TLM | Communication between components |
+| ⚙️ Configuration | Configuration database |
+
+
+🆚 Component vs Object
+
+| Feature | 🔷 uvm_component | 🟢 uvm_object |
+|---|---|---|
+| Hierarchy | Yes | No |
+| Parent-child | Yes | No |
+| Phases | Yes | No |
+| Factory | Yes | Yes |
+| Constructor | name, parent | name |
+| Examples | Driver, Monitor | Sequence, Transaction |
+
 
 
 
