@@ -386,11 +386,173 @@ Important Methods:
 
 Definition: Multiple UVM components can access the same configuration value or virtual interface using uvm_config_db.
 
-<img width="1280" height="1280" alt="WhatsApp Image 2026-11-30 at 11 17 26 PM" src="https://github.com/user-attachments/assets/0733db1a-7efa-48b1-a906-ee6f9942a197" />
+# <img width="1280" height="1280" alt="WhatsApp Image 2026-11-30 at 11 17 26 PM" src="https://github.com/user-attachments/assets/0733db1a-7efa-48b1-a906-ee6f9942a197" />
 
 # 🟢 Multi-Agent Access Using UVM Resource DB
 
 Definition: Multiple UVM components can access the same resource from the Resource Database using a common scope and resource name.
 
 Note: For reference I'm Implemented a one example check it.
+
+
+# 🔄 UVM TLM (Transaction-Level Modeling)
+TLM (Transaction-Level Modeling) is a communication mechanism used to transfer transactions between UVM components without directly connecting their internal signals.
+
+Example: A monitor sends transaction data to a scoreboard.
+
+2. 🏗️ TLM Architecture
+
+       🧪 SEQUENCE
+             |
+             v
+        SEQUENCER
+             |
+             v
+          DRIVER
+             |
+             v
+           DUT
+             |
+             v
+          MONITOR
+             |
+          TLM PORT
+             |
+             v
+        SCOREBOARD
+
+
+
+3. 🔌 Types of TLM Connections:
+
+   
+| TLM Component | Purpose |
+|---|---|
+| Port | Sends transactions |
+| Export | Provides access to implementation |
+| Implementation (IMP) | Implements communication method |
+| FIFO | Stores transactions |
+| Analysis Port | Broadcasts transactions |
+
+
+
+4. 📦 Important TLM Ports:
+
+| Port | Function |
+|---|---|
+| `uvm_blocking_put_port` | Sends data with blocking |
+| `uvm_nonblocking_put_port` | Sends data without blocking |
+| `uvm_blocking_get_port` | Receives data with blocking |
+| `uvm_nonblocking_get_port` | Receives data without blocking |
+| `uvm_analysis_port` | Broadcasts transactions |
+| `uvm_analysis_export` | Exposes analysis interface |
+| `uvm_analysis_imp` | Receives analysis transactions |
+
+
+5. 📡 TLM Communication Types:
+
+ 1. One-to-One
+    
+          Producer ──────> Consumer  
+
+
+3. One-to-Many
+
+                     ┌──> Consumer 1
+        Producer ────┼──> Consumer 2
+                     └──> Consumer 3
+
+
+4. Many-to-One
+   
+          Producer 1 ──┐
+          Producer 2 ──┼──> Consumer
+          Producer 3 ──┘
+
+# 🔄 UVM TLM 1.0 (Transaction-Level Modeling)
+
+1. 📚 What is TLM 1.0?
+TLM 1.0 is a communication mechanism in UVM used to transfer transactions between components through ports, exports and implementation (IMP).
+
+It supports communication between components without directly accessing their internal signals.
+
+2. 🏗️ TLM 1.0 Architecture:
+
+
+       📤 PRODUCER
+             |
+          TLM PORT
+             |
+          TLM EXPORT
+             |
+          TLM IMP
+             |
+       📥 CONSUMER
+
+
+   
+3. 🔌 Types of TLM 1.0 Interfaces:
+
+| Interface | Purpose |
+|---|---|
+| Put | Sends transactions |
+| Get | Receives transactions |
+| Peek | Reads without removing |
+| Transport | Combines request and response |
+
+
+4. 📦 TLM 1.0 Communication Methods:
+
+
+| Method | Description |
+|---|---|
+| `put()` | Sends transaction (blocking) |
+| `try_put()` | Attempts to send (non-blocking) |
+| `can_put()` | Checks whether sending is possible |
+| `get()` | Receives transaction (blocking) |
+| `try_get()` | Attempts to receive (non-blocking) |
+| `can_get()` | Checks whether receiving is possible |
+| `peek()` | Reads without removing |
+| `try_peek()` | Attempts to peek without blocking |
+| `transport()` | Sends request and receives response |
+
+
+5. ⚙️ TLM 1.0 Port Types:
+
+| Port Type | Purpose |
+|---|---|
+| `uvm_blocking_put_port` | Blocking send |
+| `uvm_nonblocking_put_port` | Non-blocking send |
+| `uvm_blocking_get_port` | Blocking receive |
+| `uvm_nonblocking_get_port` | Non-blocking receive |
+| `uvm_blocking_peek_port` | Blocking peek |
+| `uvm_nonblocking_peek_port` | Non-blocking peek |
+| `uvm_blocking_transport_port` | Blocking request-response |
+| `uvm_nonblocking_transport_port` | Non-blocking request-response |
+
+
+
+6. 🔗 Port vs Export vs IMP:
+
+| Port | Export | IMP |
+|---|---|---|
+| Initiates communication | Passes communication | Implements communication |
+| Used by producer | Connects interfaces | Used by consumer |
+| Requires connection | Requires connection | Provides implementation |
+
+
+Note: Reference see the above code's:
+
+Practical examples: do some practice example:
+
+
+
+
+
+
+
+
+
+
+
 
