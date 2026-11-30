@@ -1,0 +1,616 @@
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi "+UVM_RESOURCE_DB_TRACE" -l sim.log 
+# Start time: 21:06:37 on Nov 18,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1492\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/multipul_agent_resource_db/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/multipul_agent_resource_db/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/multipul_agent_resource_db/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# ** Warning: (vsim-3764) Stand-alone call to function 'read_by_name' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: my_com_A.sv Line: 11
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1492\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1492\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_test
+# my_env
+# my_agent_A
+# com_A
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_resource_db.svh(121) @ 0: reporter [RSRCDB/RDBYNAM] Resource 'uvm_test_top.env.agent_A.*.data' (type int) read by uvm_test_top.env.agent_A.com_A = (int) 500
+# UVM_INFO my_com_A.sv(12) @ 0: uvm_test_top.env.agent_A.com_A [SAMPLE] DATA=500
+# com_B
+# my_agent_B
+# com_X
+# com_Y
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -------------------------------------
+# Name          Type        Size  Value
+# -------------------------------------
+# uvm_test_top  my_test     -     @338 
+#   env         my_env      -     @351 
+#     agent_A   my_agent_A  -     @360 
+#       com_A   my_com_A    -     @379 
+#       com_B   my_com_B    -     @388 
+#     agent_B   my_agent_B  -     @369 
+#       com_X   my_com_X    -     @403 
+#       com_Y   my_com_Y    -     @412 
+# -------------------------------------
+# 
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 0: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [RSRCDB/RDBYNAM]     1
+# [SAMPLE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 0 ns  Iteration: 259  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+quit -sim
+# End time: 22:20:37 on Nov 18,2026, Elapsed time: 1:14:00
+# Errors: 0, Warnings: 2
+cd {C:\Assignment\UVM\UVM_MY\TLM\TLM_1.0\TLM Analysis interface _IN_hierchye}
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:20:49 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: top.sv(7): Cannot find `include file "consumer.sv" in directories:
+#     C:/uvm-1.2/uvm-1.2/src, C:/questasim64_10.7c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: ** while parsing file included at top.sv(8)
+# ** at consumer_wap.sv(7): Invalid type 'consumer'. Please check the type of the variable 'con'.
+# ** Error: ** while parsing file included at top.sv(8)
+# ** at consumer_wap.sv(13): (vlog-2730) Undefined variable: 'con'.
+# ** Error: ** while parsing file included at top.sv(8)
+# ** at consumer_wap.sv(13): (vlog-2164) Class or package 'consumer' not found.
+# ** Error: ** while parsing file included at top.sv(8)
+# ** at consumer_wap.sv(13): (vlog-2730) Undefined variable: 'consumer'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(8)
+# ** at consumer_wap.sv(13): near "::": syntax error, unexpected ::, expecting ';'.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(6): Invalid type 'consumer_wrapper'. Please check the type of the variable 'con_wap'.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2730) Undefined variable: 'con_wap'.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2164) Class or package 'consumer_wrapper' not found.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2730) Undefined variable: 'consumer_wrapper'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): near "::": syntax error, unexpected ::, expecting ';'.
+# End time: 22:20:52 on Nov 18,2026, Elapsed time: 0:00:03
+# Errors: 11, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:21:44 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(6): Invalid type 'consumer_wrapper'. Please check the type of the variable 'con_wap'.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2730) Undefined variable: 'con_wap'.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2164) Class or package 'consumer_wrapper' not found.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2730) Undefined variable: 'consumer_wrapper'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): near "::": syntax error, unexpected ::, expecting ';'.
+# End time: 22:21:44 on Nov 18,2026, Elapsed time: 0:00:00
+# Errors: 5, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:22:53 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2164) Class or package 'consumer_wrapper' not found.
+# ** Error: ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): (vlog-2730) Undefined variable: 'consumer_wrapper'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(10)
+# ** at my_env.sv(13): near "::": syntax error, unexpected ::, expecting ';'.
+# End time: 22:22:53 on Nov 18,2026, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:23:07 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:23:08 on Nov 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:23:08 on Nov 18,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17444\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17444\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17444\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_test
+# my_env
+# producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -----------------------------------------------
+# Name           Type                 Size  Value
+# -----------------------------------------------
+# uvm_test_top   my_test              -     @334 
+#   env          my_env               -     @347 
+#     con_wap    consumer_wap         -     @365 
+#       a_exp_A  uvm_analysis_export  -     @374 
+#       con      consumer             -     @384 
+#         a_imp  uvm_analysis_imp     -     @393 
+#     pro        producer             -     @356 
+#       a_put    uvm_analysis_port    -     @403 
+# -----------------------------------------------
+# 
+# UVM_INFO producer.sv(17) @ 0: uvm_test_top.env.pro [PRODUCER] value = 15
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = f
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PRODUCER]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [consumer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:24:06 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:24:07 on Nov 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:24:08 on Nov 18,2026, Elapsed time: 0:01:00
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:24:08 on Nov 18,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6300\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6300\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6300\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_test
+# my_env
+# producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -----------------------------------------------
+# Name           Type                 Size  Value
+# -----------------------------------------------
+# uvm_test_top   my_test              -     @334 
+#   env          my_env               -     @347 
+#     con_wap    consumer_wap         -     @365 
+#       a_exp_A  uvm_analysis_export  -     @374 
+#       con      consumer             -     @384 
+#         a_imp  uvm_analysis_imp     -     @393 
+#     pro        producer             -     @356 
+#       a_put    uvm_analysis_port    -     @403 
+# -----------------------------------------------
+# 
+# UVM_INFO producer.sv(19) @ 0: uvm_test_top.env.pro [PRODUCER] value = 19
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 13
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PRODUCER]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [consumer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:25:04 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:25:05 on Nov 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:25:07 on Nov 18,2026, Elapsed time: 0:00:59
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:25:07 on Nov 18,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_14148\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_14148\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_14148\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_test
+# my_env
+# producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -----------------------------------------------
+# Name           Type                 Size  Value
+# -----------------------------------------------
+# uvm_test_top   my_test              -     @334 
+#   env          my_env               -     @347 
+#     con_wap    consumer_wap         -     @365 
+#       a_exp_A  uvm_analysis_export  -     @374 
+#       con      consumer             -     @384 
+#         a_imp  uvm_analysis_imp     -     @393 
+#     pro        producer             -     @356 
+#       a_put    uvm_analysis_port    -     @403 
+# -----------------------------------------------
+# 
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 15
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = f
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 14
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = e
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 10
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = a
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 30
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 1e
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 20
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 14
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 17
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 11
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 26
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 1a
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 27
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 1b
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 23
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 17
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 19
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 13
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   24
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PRODUCER]    10
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [consumer]    10
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:26:07 on Nov 18,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:26:08 on Nov 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:26:09 on Nov 18,2026, Elapsed time: 0:01:02
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:26:09 on Nov 18,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_29888\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM Analysis interface _IN_hierchye/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_29888\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_29888\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_test
+# my_env
+# producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -----------------------------------------------
+# Name           Type                 Size  Value
+# -----------------------------------------------
+# uvm_test_top   my_test              -     @334 
+#   env          my_env               -     @347 
+#     con_wap    consumer_wap         -     @365 
+#       a_exp_A  uvm_analysis_export  -     @374 
+#       con      consumer             -     @384 
+#         a_imp  uvm_analysis_imp     -     @393 
+#     pro        producer             -     @356 
+#       a_put    uvm_analysis_port    -     @403 
+# -----------------------------------------------
+# 
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 15
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 15
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 14
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 14
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 10
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 10
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 30
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 30
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 20
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 20
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 17
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 17
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 26
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 26
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 27
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 27
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 23
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 23
+# UVM_INFO producer.sv(18) @ 0: uvm_test_top.env.pro [PRODUCER] value = 19
+# consumer
+# UVM_INFO consumer_A.sv(17) @ 0: uvm_test_top.env.con_wap.con [consumer]  Received value = 19
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 200: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 200: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   24
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PRODUCER]    10
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [consumer]    10
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 200 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+# End time: 23:09:45 on Nov 18,2026, Elapsed time: 0:43:36
+# Errors: 0, Warnings: 1
