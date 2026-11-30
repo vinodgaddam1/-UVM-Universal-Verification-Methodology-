@@ -299,7 +299,7 @@ Examples:
 - 📊 Scoreboard
 - 📈 Coverage Collector
 
-⚙️ Important Features
+# ⚙️ Important Features
 
 | Feature | Description |
 |---|---|
@@ -310,7 +310,7 @@ Examples:
 | ⚙️ Configuration | Configuration database |
 
 
-🆚 Component vs Object
+# 🆚 Component vs Object
 
 | Feature | 🔷 uvm_component | 🟢 uvm_object |
 |---|---|---|
@@ -322,11 +322,11 @@ Examples:
 | Examples | Driver, Monitor | Sequence, Transaction |
 
 
-📚 UVM Database 
+# 📚 UVM Database 
 UVM provides two important databases to share information between components.
 
 
-1. 🔵 UVM Configuration Database (uvm_config_db)
+# 1. 🔵 UVM Configuration Database (uvm_config_db)
 Definition: Used to pass configuration information between UVM components.
 
 Syntax:
@@ -348,7 +348,7 @@ Applications:
 - 🔄 Component configuration
 
 
-2. 🟢 UVM Resource Database (uvm_resource_db)
+# 2. 🟢 UVM Resource Database (uvm_resource_db)
 Definition: Used to store and retrieve shared resources using scope and name.
 
 Syntax:
@@ -382,8 +382,15 @@ Important Methods:
 | Integer | ✅ | ✅ |
 | Configuration object | ✅ | ✅ |
 
+# 🔵 Multi-Agent Access Using UVM Config DB
 
+Definition: Multiple UVM components can access the same configuration value or virtual interface using uvm_config_db.
 
+<img width="1280" height="1280" alt="WhatsApp Image 2026-11-30 at 11 17 26 PM" src="https://github.com/user-attachments/assets/0733db1a-7efa-48b1-a906-ee6f9942a197" />
 
+# 🟢 Multi-Agent Access Using UVM Resource DB
 
+Definition: Multiple UVM components can access the same resource from the Resource Database using a common scope and resource name.
+
+Note: For reference I'm Implemented a one example check it.
 
