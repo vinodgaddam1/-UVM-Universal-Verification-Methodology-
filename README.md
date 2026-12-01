@@ -545,13 +545,80 @@ Note: Reference see the above code's:
 
 Practical examples: do some practice example:
 
+# 🔷 TLM 1.0 Communication in UVM
+TLM (Transaction-Level Modeling) is used for communication between UVM components without directly connecting their signals.
+
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-02 at 12 04 48 AM" src="https://github.com/user-attachments/assets/1362878f-f734-48a2-8420-4a53b6e66783" />
+
+TLM 1.0 supports three types of communication:
+1️⃣ Unidirectional Communication ➡️
+- Communication happens in one direction only.
+- One component acts as a Producer.
+- Another component acts as a Consumer.
+- Data flows from Producer to Consumer.
+📌 Example 1: Monitor sends transaction data to Scoreboard.
+
+📌 Example 2: Sequence sends transaction to Driver through a Sequencer.
+
+Diagram:
+
+Producer ➡️ Consumer
+
+Important points:
+- One-way communication.
+- Producer sends data.
+- Consumer receives data.
+- Commonly used TLM interfaces: put(), get() and analysis_write().
+
+
+2️⃣ Bidirectional Communication ↔️
+- Communication happens in both directions.
+- Both components can send and receive information.
+- Each component can act as both Producer and Consumer.
+📌 Example 1: Component A sends a request to Component B, and Component B returns a response.
+
+📌 Example 2: Two UVM components exchange transactions in both directions.
+
+Diagram:
+
+Component A ↔️ Component B
+
+Important points:
+- Two-way communication.
+- Request and response mechanism.
+- Both components can communicate with each other.
+- Example interface: transport().
+3️⃣ Broadcasting Communication 📢
+- One Producer sends the same transaction to multiple Consumers.
+- All connected Consumers receive the transaction.
+- It is a one-to-many communication mechanism.
+📌 Example 1: Monitor broadcasts transaction data to Scoreboard and Coverage Collector.
+
+📌 Example 2: Monitor sends observed transactions to multiple subscribers.
 
 
 
+                   ➡️ Consumer A
+                 /
+    Producer  ──── ➡️ Consumer B
+                 \
+                   ➡️ Consumer C
 
 
 
+  Important points:
+- One-to-many communication.
+- Multiple Consumers receive the same transaction.
+- Producer does not need to know the internal implementation of Consumers.
+- Commonly implemented using uvm_analysis_port.
 
+📚 Quick Comparison:
+
+| Type | Communication | Example |
+|---|---|---|
+| ➡️ Unidirectional | One-way | Monitor → Scoreboard |
+| ↔️ Bidirectional | Two-way | Request ↔ Response |
+| 📢 Broadcasting | One-to-many | Monitor → Scoreboard + Coverage |
 
 
 
