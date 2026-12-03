@@ -621,7 +621,7 @@ Important points:
 | 📢 Broadcasting | One-to-many | Monitor → Scoreboard + Coverage |
 
 
-Example -1: put-interface()
-<img width="3464" height="3464" alt="WhatsApp Image 2026-12-03 at 9 34 01 PM" src="https://github.com/user-attachments/assets/eca6092d-f67d-4f3b-bf61-74309a1440f1" />
+# Example -1: put-interface()
+# <img width="3464" height="3464" alt="WhatsApp Image 2026-12-03 at 9 34 01 PM" src="https://github.com/user-attachments/assets/eca6092d-f67d-4f3b-bf61-74309a1440f1" />
 
 
