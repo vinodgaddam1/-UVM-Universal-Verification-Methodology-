@@ -624,4 +624,9 @@ Important points:
 # Example -1: put-interface()
 # <img width="3464" height="3464" alt="WhatsApp Image 2026-12-03 at 9 34 01 PM" src="https://github.com/user-attachments/assets/eca6092d-f67d-4f3b-bf61-74309a1440f1" />
 
+# Example -2: get-interface()
+# <img width="3464" height="3464" alt="Picsart_26-12-06_14-27-04-693" src="https://github.com/user-attachments/assets/ed3513ed-0be1-484f-82a7-6b44de5e7db7" />
+
+# Example -3: analysis-interface()
+# <img width="3464" height="3464" alt="Picsart_26-12-06_14-40-46-779" src="https://github.com/user-attachments/assets/30c730d0-3254-421c-85db-0f7b6ba63716" />
 
