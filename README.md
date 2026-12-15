@@ -632,3 +632,8 @@ Important points:
 
 # Example -4: tlm-analysis-export()
 # <img width="3464" height="3464" alt="Picsart_26-12-14_19-10-59-575" src="https://github.com/user-attachments/assets/e6285442-649b-4858-b5a4-e1ea4535f45c" />
+
+# Example -5: tlm_fifo()
+# <img width="3464" height="3464" alt="Picsart_26-12-15_18-16-39-320" src="https://github.com/user-attachments/assets/a6d8b150-47c7-47ea-9ccd-d1064d79d3bd" />
+
+
