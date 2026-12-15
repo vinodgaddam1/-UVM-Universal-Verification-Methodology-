@@ -1,0 +1,2349 @@
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:06:22 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_9528\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_9528\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_9528\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# ** Fatal: (SIGSEGV) Bad handle or reference.
+#    Time: 0 ns  Iteration: 20  Process: /uvm_pkg::uvm_phase::m_run_phases/#FORK#2213_4f60fba1 File: C:/uvm-1.2/uvm-1.2/src/base/uvm_port_base.svh
+# Fatal error in Function uvm_pkg/uvm_port_base::connect at C:/uvm-1.2/uvm-1.2/src/base/uvm_port_base.svh line 432
+# 
+# HDL call sequence:
+# Stopped at C:/uvm-1.2/uvm-1.2/src/base/uvm_port_base.svh 432 Function uvm_pkg/uvm_port_base::connect
+# called from  fifo_env.sv 19 Function fifo_top_sv_unit/fifo_env::connect_phase
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_common_phases.svh 111 Function uvm_pkg/uvm_connect_phase::exec_func
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_bottomup_phase.svh 108 Function uvm_pkg/uvm_bottomup_phase::execute
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_bottomup_phase.svh 81 Function uvm_pkg/uvm_bottomup_phase::traverse
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_bottomup_phase.svh 61 Function uvm_pkg/uvm_bottomup_phase::traverse
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_bottomup_phase.svh 61 Function uvm_pkg/uvm_bottomup_phase::traverse
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_phase.svh 1390 Task uvm_pkg/uvm_phase::execute_phase
+# called from  C:/uvm-1.2/uvm-1.2/src/base/uvm_phase.svh 2213 Task uvm_pkg/uvm_phase::m_run_phases
+# 
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:13:59 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:14:00 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:14:02 on Nov 19,2026, Elapsed time: 0:07:40
+# Errors: 2, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:14:02 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_23040\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_23040\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_23040\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO fifo_producer.sv(19) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 6ec90f78
+# UVM_INFO fifo_consumer.sv(18) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 6ec90f78
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    5
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [fifo_consumer]     1
+# [fifo_producer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:15:35 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:15:36 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:15:38 on Nov 19,2026, Elapsed time: 0:01:36
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:15:38 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2980\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2980\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2980\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_producer.sv(19) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 6ec90f78
+# UVM_INFO fifo_consumer.sv(18) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 6ec90f78
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     1
+# [fifo_producer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:16:55 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: (vlog-13069) ** while parsing file included at fifo_top.sv(6)
+# ** at fifo_seq_item.sv(6): near "{": syntax error, unexpected '{'.
+# End time: 22:16:56 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog fifo_top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:17:33 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:17:34 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:17:38 on Nov 19,2026, Elapsed time: 0:02:00
+# Errors: 4, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:17:39 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_18624\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_18624\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_18624\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_producer.sv(19) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(18) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 182
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    6
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     1
+# [fifo_producer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:22:51 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:22:52 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:22:54 on Nov 19,2026, Elapsed time: 0:05:15
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:22:54 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_19712\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_19712\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_19712\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] sent data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   44
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:23:54 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:23:55 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:23:57 on Nov 19,2026, Elapsed time: 0:01:03
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:23:57 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_16756\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_16756\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_16756\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   44
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:29:02 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:29:03 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:29:05 on Nov 19,2026, Elapsed time: 0:05:08
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:29:05 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1800\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# ** Error: (vsim-3043) Unresolved reference to 'fifo'.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_consumer.sv Line: 23
+# ** Error: (vsim-3043) Unresolved reference to 'fifo' in $root.fifo.size.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_consumer.sv Line: 23
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 4
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:30:58 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:30:59 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:29:05 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1800\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1800\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_1800\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 1
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   45
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:34:51 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:34:52 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:34:54 on Nov 19,2026, Elapsed time: 0:05:49
+# Errors: 2, Warnings: 2
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:34:54 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_25548\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_25548\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_25548\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 30
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   45
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:39:49 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:39:50 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:39:52 on Nov 19,2026, Elapsed time: 0:04:58
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:39:52 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_20692\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_20692\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_20692\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 30
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   46
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:41:04 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:41:05 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:41:07 on Nov 19,2026, Elapsed time: 0:01:15
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:41:07 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_22376\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_22376\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_22376\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 10
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   46
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:41:52 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:41:53 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:41:55 on Nov 19,2026, Elapsed time: 0:00:48
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:41:55 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6360\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6360\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_6360\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 20
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   46
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:42:32 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:42:33 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:42:35 on Nov 19,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:42:35 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_8808\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_8808\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_8808\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 20
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 127
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 18e
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1d
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 45
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 31
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 122
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = f
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 26
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a2
+# UVM_INFO fifo_producer.sv(20) @ 0: uvm_test_top.env.pro [fifo_producer] sent data = 1a
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 127
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 18e
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1d
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 45
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 31
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 122
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = f
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 26
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a2
+# UVM_INFO fifo_consumer.sv(19) @ 0: uvm_test_top.env.con [fifo_consumer] Receive data = 1a
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   46
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    20
+# [fifo_producer]    20
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:46:57 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:46:58 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:47:00 on Nov 19,2026, Elapsed time: 0:04:25
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:47:00 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17248\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17248\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17248\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 30
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_producer.sv(21) @ 20: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 20: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(21) @ 30: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 30: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_producer.sv(21) @ 40: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 40: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_producer.sv(21) @ 50: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 50: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO fifo_producer.sv(21) @ 60: uvm_test_top.env.pro [fifo_producer] sent data = 39
+# UVM_INFO fifo_consumer.sv(19) @ 60: uvm_test_top.env.con [fifo_consumer] Receive data = 39
+# UVM_INFO fifo_producer.sv(21) @ 70: uvm_test_top.env.pro [fifo_producer] sent data = 73
+# UVM_INFO fifo_consumer.sv(19) @ 70: uvm_test_top.env.con [fifo_consumer] Receive data = 73
+# UVM_INFO fifo_producer.sv(21) @ 80: uvm_test_top.env.pro [fifo_producer] sent data = 1c5
+# UVM_INFO fifo_consumer.sv(19) @ 80: uvm_test_top.env.con [fifo_consumer] Receive data = 1c5
+# UVM_INFO fifo_producer.sv(21) @ 90: uvm_test_top.env.pro [fifo_producer] sent data = 183
+# UVM_INFO fifo_consumer.sv(19) @ 90: uvm_test_top.env.con [fifo_consumer] Receive data = 183
+# UVM_INFO fifo_producer.sv(21) @ 100: uvm_test_top.env.pro [fifo_producer] sent data = 10f
+# UVM_INFO fifo_consumer.sv(19) @ 100: uvm_test_top.env.con [fifo_consumer] Receive data = 10f
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   26
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     1
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]    10
+# [fifo_producer]    10
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:51:16 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: ** while parsing file included at fifo_top.sv(9)
+# ** at fifo_env.sv(32): Illegal declaration after the statement near line '26'.  Declarations must precede statements.  Look for stray semicolons.
+# End time: 22:51:17 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog fifo_top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:52:42 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:52:43 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:52:46 on Nov 19,2026, Elapsed time: 0:05:46
+# Errors: 4, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:52:46 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17216\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# ** Error: (vsim-3043) Unresolved reference to 'is_empty'.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_env.sv Line: 34
+# ** Error: (vsim-3043) Unresolved reference to 'is_full'.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_env.sv Line: 36
+# ** Error: (vsim-3043) Unresolved reference to 'is_full' in $root.is_full.used.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_env.sv Line: 36
+# ** Error: (vsim-3043) Unresolved reference to 'is_empty' in $root.is_empty.used.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_env.sv Line: 34
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 4
+
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:54:22 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:54:23 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:52:46 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17216\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17216\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_17216\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 5
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_env.sv(34) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 1
+# UVM_INFO fifo_env.sv(36) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_producer.sv(21) @ 20: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 20: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(21) @ 30: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 30: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_producer.sv(21) @ 40: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 40: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_producer.sv(21) @ 50: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 50: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   18
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     5
+# [fifo_producer]     5
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 22:58:30 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 22:58:31 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 22:58:34 on Nov 19,2026, Elapsed time: 0:05:48
+# Errors: 4, Warnings: 2
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 22:58:34 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_3208\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_3208\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_3208\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(26) @ 0: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 10
+# UVM_INFO fifo_env.sv(31) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_env.sv(34) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 1
+# UVM_INFO fifo_env.sv(36) @ 0: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_producer.sv(21) @ 20: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 20: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(21) @ 30: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 30: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_producer.sv(21) @ 40: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 40: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_producer.sv(21) @ 50: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 50: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   18
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     5
+# [fifo_producer]     5
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:01:30 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:01:31 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 23:01:34 on Nov 19,2026, Elapsed time: 0:03:00
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 23:01:34 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28300\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# ** Error: (vsim-3043) Unresolved reference to 'fifo'.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_producer.sv Line: 24
+# ** Error: (vsim-3043) Unresolved reference to 'fifo' in $root.fifo.used.
+#    Time: 0 ns  Iteration: 0  Region: /fifo_top_sv_unit File: fifo_producer.sv Line: 24
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 4
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:03:32 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# ** Error: ** while parsing file included at fifo_top.sv(8)
+# ** at fifo_producer.sv(5): Invalid type 'fifo'. Please check the type of the variable 'f1'.
+# ** Error: ** while parsing file included at fifo_top.sv(8)
+# ** at fifo_producer.sv(13): (vlog-2730) Undefined variable: 'f1'.
+# ** Error: ** while parsing file included at fifo_top.sv(8)
+# ** at fifo_producer.sv(13): (vlog-2164) Class or package 'fifo' not found.
+# ** Error: ** while parsing file included at fifo_top.sv(8)
+# ** at fifo_producer.sv(13): (vlog-2730) Undefined variable: 'fifo'.
+# ** Error: (vlog-13069) ** while parsing file included at fifo_top.sv(8)
+# ** at fifo_producer.sv(13): near "::": syntax error, unexpected ::, expecting ';'.
+# End time: 23:03:33 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 5, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 1
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog fifo_top.sv +incdir+C:/uvm-1.2/uvm-1.2/src "
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:04:50 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:04:51 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 23:01:34 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28300\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28300\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28300\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(27) @ 1: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 10
+# UVM_INFO fifo_env.sv(32) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_env.sv(35) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 1
+# UVM_INFO fifo_env.sv(37) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO fifo_producer.sv(21) @ 20: uvm_test_top.env.pro [fifo_producer] sent data = 1ba
+# UVM_INFO fifo_consumer.sv(19) @ 20: uvm_test_top.env.con [fifo_consumer] Receive data = 1ba
+# UVM_INFO fifo_producer.sv(21) @ 30: uvm_test_top.env.pro [fifo_producer] sent data = 1ac
+# UVM_INFO fifo_consumer.sv(19) @ 30: uvm_test_top.env.con [fifo_consumer] Receive data = 1ac
+# UVM_INFO fifo_producer.sv(21) @ 40: uvm_test_top.env.pro [fifo_producer] sent data = 1ce
+# UVM_INFO fifo_consumer.sv(19) @ 40: uvm_test_top.env.con [fifo_consumer] Receive data = 1ce
+# UVM_INFO fifo_producer.sv(21) @ 50: uvm_test_top.env.pro [fifo_producer] sent data = 1c8
+# UVM_INFO fifo_consumer.sv(19) @ 50: uvm_test_top.env.con [fifo_consumer] Receive data = 1c8
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   18
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     5
+# [fifo_producer]     5
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:06:17 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:06:18 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 23:06:20 on Nov 19,2026, Elapsed time: 0:04:46
+# Errors: 2, Warnings: 2
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 23:06:20 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2372\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2372\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_2372\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(27) @ 1: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 10
+# UVM_INFO fifo_env.sv(32) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_env.sv(35) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 1
+# UVM_INFO fifo_env.sv(37) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(19) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   10
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     1
+# [fifo_producer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 23:10:45 on Nov 19,2026
+# vlog -reportprogress 300 fifo_top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package fifo_top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 23:10:46 on Nov 19,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 23:10:49 on Nov 19,2026, Elapsed time: 0:04:29
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 23:10:49 on Nov 19,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_12256\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.fifo_top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/TLM/TLM_1.0/TLM_FIFO/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.fifo_top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_12256\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_12256\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+# fifo_test
+# fifo_env
+# fifo_cosumer
+# fifo_producer
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------
+# Name                   Type                   Size  Value
+# ---------------------------------------------------------
+# uvm_test_top           fifo_test              -     @334 
+#   env                  fifo_env               -     @347 
+#     con                fifo_consumer          -     @365 
+#       get_port         uvm_blocking_get_port  -     @423 
+#     fifo               uvm_tlm_fifo #(T)      -     @374 
+#       get_ap           uvm_analysis_port      -     @413 
+#       get_peek_export  uvm_get_peek_imp       -     @393 
+#       put_ap           uvm_analysis_port      -     @403 
+#       put_export       uvm_put_imp            -     @383 
+#     pro                fifo_producer          -     @356 
+#       put_port         uvm_blocking_put_port  -     @433 
+# ---------------------------------------------------------
+# 
+# UVM_INFO fifo_env.sv(27) @ 1: uvm_test_top.env [FIFO_SIZE] FIFO_SIZE = 10
+# UVM_INFO fifo_env.sv(32) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_env.sv(35) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 1
+# UVM_INFO fifo_env.sv(37) @ 1: uvm_test_top.env [FIFO_USED] FIFO_USED = 0
+# UVM_INFO fifo_producer.sv(21) @ 10: uvm_test_top.env.pro [fifo_producer] sent data = 182
+# UVM_INFO fifo_consumer.sv(20) @ 10: uvm_test_top.env.con [fifo_consumer] Receive data = 182
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   10
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FIFO_SIZE]     1
+# [FIFO_USED]     3
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [fifo_consumer]     1
+# [fifo_producer]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 68  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+# End time: 23:11:21 on Nov 19,2026, Elapsed time: 0:00:32
+# Errors: 0, Warnings: 1
