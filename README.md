@@ -636,4 +636,7 @@ Important points:
 # Example -5: tlm_fifo()
 # <img width="3464" height="3464" alt="Picsart_26-12-15_18-16-39-320" src="https://github.com/user-attachments/assets/a6d8b150-47c7-47ea-9ccd-d1064d79d3bd" />
 
+# Example -6: analysis_fifo()
+# <img width="3464" height="3464" alt="Picsart_26-12-16_18-28-38-934" src="https://github.com/user-attachments/assets/9bb7e02e-f07f-4467-848c-7b542eec0e5d" />
+
 
