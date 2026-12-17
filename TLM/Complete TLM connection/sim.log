@@ -1,0 +1,249 @@
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 14:02:24 on Nov 21,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28200\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# ** Error: (vsim-3567) my_consumer.sv(19): No field named 'connent'.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: top.sv
+# ** Error: (vsim-3567) my_consumer.sv(19): No field named 'connent'.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: top.sv
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 4
+cd {C:\Assignment\UVM\UVM_MY\example_of_TLM1.0}
+
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 14:03:08 on Nov 21,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 14:03:09 on Nov 21,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 14:02:24 on Nov 21,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28200\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28200\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_28200\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_converter
+# STIMULAS
+# UVM_ERROR @ 0: uvm_test_top.my_env.pro.convert.put_port [Connection Error] connection count of 0 does not meet required minimum of 1
+# UVM_FATAL @ 0: reporter [BUILDERR] stopping due to build errors
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 0: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    2
+# UVM_WARNING :    0
+# UVM_ERROR :    1
+# UVM_FATAL :    1
+# ** Report counts by id
+# [BUILDERR]     1
+# [Connection Error]     1
+# [RNTST]     1
+# [UVM/RELNOTES]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(135)
+#    Time: 0 ns  Iteration: 28  Region: /uvm_pkg::uvm_phase::m_run_phases
+# 1
+# Break in Function uvm_pkg/uvm_root::die at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 135
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 14:30:17 on Nov 21,2026
+# vlog -reportprogress 300 top.sv "+incdir+C:/uvm-1.2/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 14:30:19 on Nov 21,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# End time: 14:30:20 on Nov 21,2026, Elapsed time: 0:27:56
+# Errors: 2, Warnings: 2
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi -l sim.log 
+# Start time: 14:30:20 on Nov 21,2026
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_24468\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Assignment/UVM/UVM_MY/example_of_TLM1.0/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading work.top
+# Compiling C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_24468\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/HP/AppData/Local/Temp\HP@VINODKUMAR_dpi_24468\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_10.7c/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test my_test...
+# my_converter
+# STIMULAS
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# -----------------------------------------------------------
+# Name                     Type                   Size  Value
+# -----------------------------------------------------------
+# uvm_test_top             my_test                -     @334 
+#   my_env                 my_env                 -     @347 
+#     con                  my_consumer            -     @365 
+#       apb_drv            my_driver              -     @423 
+#         get_port         uvm_blocking_get_port  -     @432 
+#       con_fifo           uvm_tlm_fifo #(T)      -     @374 
+#         get_ap           uvm_analysis_port      -     @413 
+#         get_peek_export  uvm_get_peek_imp       -     @393 
+#         put_ap           uvm_analysis_port      -     @403 
+#         put_export       uvm_put_imp            -     @383 
+#     pro                  my_producer            -     @356 
+#       convert            my_convert             -     @500 
+#         get_port         uvm_blocking_get_port  -     @509 
+#         put_port         uvm_blocking_put_port  -     @519 
+#       pro_fifo           uvm_tlm_fifo #(T)      -     @442 
+#         get_ap           uvm_analysis_port      -     @481 
+#         get_peek_export  uvm_get_peek_imp       -     @461 
+#         put_ap           uvm_analysis_port      -     @471 
+#         put_export       uvm_put_imp            -     @451 
+#       stim               my_stim                -     @491 
+#         put_port         uvm_blocking_put_port  -     @529 
+# -----------------------------------------------------------
+# 
+# UVM_INFO my_stim.sv(20) @ 0: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = 440729de | data = e786e823 write = 1
+# UVM_INFO my_stim.sv(20) @ 0: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = cdc896ae | data = c37a578f write = 0
+# UVM_INFO my_convert.sv(27) @ 0: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 1141320158 | WDATA = 3884378147 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 0: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 3452475054 | WDATA = 3279574927 | WRITE_READ = 0
+# UVM_INFO my_driver.sv(18) @ 0: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 1141320158 | WDATA = 3884378147 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 0: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = 599ac247 | data = e71d9e47 write = 1
+# UVM_INFO my_stim.sv(20) @ 0: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = 1261ed8b | data = ebb26d2 write = 1
+# UVM_INFO my_convert.sv(27) @ 0: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 1503314503 | WDATA = 3877477959 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 0: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = c6c97b9a | data = 81e87da0 write = 1
+# UVM_INFO my_driver.sv(18) @ 10: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 3452475054 | WDATA = 3279574927 | WRITE_READ = 0
+# UVM_INFO my_convert.sv(27) @ 10: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 308407691 | WDATA = 247146194 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 10: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = fd0a5786 | data = 31b0943c write = 0
+# UVM_INFO my_driver.sv(18) @ 20: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 1503314503 | WDATA = 3877477959 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 20: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 3335093146 | WDATA = 2179497376 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 20: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = c1a32d2e | data = e17e588f write = 1
+# UVM_INFO my_driver.sv(18) @ 30: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 308407691 | WDATA = 247146194 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 30: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 4245313414 | WDATA = 833655868 | WRITE_READ = 0
+# UVM_INFO my_stim.sv(20) @ 30: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = b33cc468 | data = 104834dd write = 1
+# UVM_INFO my_driver.sv(18) @ 40: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 3335093146 | WDATA = 2179497376 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 40: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 3248696622 | WDATA = 3783153807 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 40: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = 6ed44f74 | data = 30725f10 write = 1
+# UVM_INFO my_driver.sv(18) @ 50: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 4245313414 | WDATA = 833655868 | WRITE_READ = 0
+# UVM_INFO my_convert.sv(27) @ 50: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 3007104104 | WDATA = 273167581 | WRITE_READ = 1
+# UVM_INFO my_stim.sv(20) @ 50: uvm_test_top.my_env.pro.stim [STIM] MEM:addr = bcd1fa18 | data = 6b00449a write = 0
+# UVM_INFO my_driver.sv(18) @ 60: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 3248696622 | WDATA = 3783153807 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 60: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 1859407732 | WDATA = 812801808 | WRITE_READ = 1
+# UVM_INFO my_driver.sv(18) @ 70: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 3007104104 | WDATA = 273167581 | WRITE_READ = 1
+# UVM_INFO my_convert.sv(27) @ 70: uvm_test_top.my_env.pro.convert [CONVERT] APB_TX: ADDR = 3167877656 | WDATA = 1795179674 | WRITE_READ = 0
+# UVM_INFO my_driver.sv(18) @ 80: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 1859407732 | WDATA = 812801808 | WRITE_READ = 1
+# UVM_INFO my_driver.sv(18) @ 90: uvm_test_top.my_env.con.apb_drv [DRIVER] APB_TX: ADDR = 3167877656 | WDATA = 1795179674 | WRITE_READ = 0
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_objection.svh(1270) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO C:/uvm-1.2/uvm-1.2/src/base/uvm_report_server.svh(847) @ 100: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   34
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [CONVERT]    10
+# [DRIVER]    10
+# [RNTST]     1
+# [STIM]    10
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 100 ns  Iteration: 69  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/uvm-1.2/src/base/uvm_root.svh line 517
+# End time: 14:31:26 on Nov 21,2026, Elapsed time: 0:01:06
+# Errors: 0, Warnings: 1
