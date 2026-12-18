@@ -722,20 +722,4 @@ F. Simulation Control
 +UVM_OBJECTION_TRACE
 
 
-# 2. 🔧 UVM Command Line Processor Class Methods
-
-Class name:
-uvm_cmdline_processor
-
-| Method | Purpose |
-|---|---|
-| `get_inst()` | Gets CLP singleton instance |
-| `get_args()` | Gets all command-line arguments |
-| `get_plusargs()` | Gets all plus arguments |
-| `get_uvm_args()` | Gets UVM-specific arguments |
-| `get_arg_matches()` | Finds matching arguments |
-| `get_arg_value()` | Gets the first matching argument's value |
-| `get_arg_values()` | Gets all matching argument values |
-| `get_tool_name()` | Returns simulator name |
-| `get_tool_version()` | Returns simulator version |
 
