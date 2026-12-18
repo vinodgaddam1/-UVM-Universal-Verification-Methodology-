@@ -642,3 +642,100 @@ Important points:
 # Example-7: Complete_TLM_conncetion()
 # <img width="3464" height="3464" alt="Picsart_26-12-17_18-32-51-289" src="https://github.com/user-attachments/assets/85cd1196-2365-4297-aee2-2904af414870" />
 
+# 🚀 Command Line Processor (CLP) in UVM
+1. 📌 What is CLP?
+Command Line Processor (CLP) is a UVM mechanism used to pass arguments from the simulator command line to the UVM testbench during runtime.It allows us to control simulation behavior without modifying the testbench code.UVM provides the uvm_cmdline_processor class for handling command-line arguments.
+
+2. 🎯 Why do we use CLP?
+- ✅ Select different UVM tests.
+- ✅ Control verbosity levels.
+- ✅ Pass custom arguments.
+- ✅ Configure simulation behavior.
+- ✅ Control transaction counts.
+- ✅ Debug UVM testbenches.
+
+A. Test Selection
+| Command | Purpose |
+|---|---|
+| `+UVM_TESTNAME` | Selects which UVM test to execute |
+
++UVM_TESTNAME=axi_wr_test
+
+B. Verbosity Control
+
+| Command | Purpose |
+|---|---|
+| `+UVM_VERBOSITY` | Sets global verbosity |
+| `+uvm_set_verbosity` | Sets component-specific verbosity |
+
+# Verbosity levels:
+| Level | Meaning |
+|---|---|
+| `UVM_NONE` | No messages |
+| `UVM_LOW` | Low-level messages |
+| `UVM_MEDIUM` | Medium-level messages |
+| `UVM_HIGH` | High-level messages |
+| `UVM_FULL` | Full messages |
+| `UVM_DEBUG` | Debug-level messages |
+
++UVM_VERBOSITY=UVM_HIGH
++uvm_set_verbosity=uvm_test_top.env.agent.drv,*,UVM_HIGH,run
+
+C. Reporting Control
+
+| Command | Purpose |
+|---|---|
+| `+uvm_set_action` | Changes report action |
+| `+uvm_set_severity` | Changes report severity |
+
++uvm_set_action=*,*,UVM_ERROR,UVM_DISPLAY
++uvm_set_severity=*,*,UVM_WARNING,UVM_ERROR
+
+D. Factory Override
+| Command | Purpose |
+|---|---|
+| `+uvm_set_type_override` | Performs type-based factory override |
+| `+uvm_set_inst_override` | Performs instance-based factory override |
+
++uvm_set_type_override=axi_tx,axi_tx_extended
++uvm_set_inst_override=axi_env.agent.drv,axi_drv,axi_drv_debug
+
+E. Configuration Control
+
+| Command | Purpose |
+|---|---|
+| `+uvm_set_config_int` | Sets integer configuration |
+| `+uvm_set_config_string` | Sets string configuration |
+
++uvm_set_config_int=*,*,NUM_WR,10
++uvm_set_config_string=*,*,MODE,WRITE
+
+F. Simulation Control
+
+| Command | Purpose |
+|---|---|
+| `+UVM_TIMEOUT` | Sets maximum simulation time |
+| `+UVM_MAX_QUIT_COUNT` | Sets maximum report count before quitting |
+| `+UVM_OBJECTION_TRACE` | Enables objection debugging |
+
++UVM_TIMEOUT=100000
++UVM_OBJECTION_TRACE
+
+
+# 2. 🔧 UVM Command Line Processor Class Methods
+
+Class name:
+uvm_cmdline_processor
+
+| Method | Purpose |
+|---|---|
+| `get_inst()` | Gets CLP singleton instance |
+| `get_args()` | Gets all command-line arguments |
+| `get_plusargs()` | Gets all plus arguments |
+| `get_uvm_args()` | Gets UVM-specific arguments |
+| `get_arg_matches()` | Finds matching arguments |
+| `get_arg_value()` | Gets the first matching argument's value |
+| `get_arg_values()` | Gets all matching argument values |
+| `get_tool_name()` | Returns simulator name |
+| `get_tool_version()` | Returns simulator version |
+
