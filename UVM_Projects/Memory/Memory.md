@@ -185,3 +185,10 @@ Potential extensions to the current environment:
 *Developed as part of my ASIC Design & Verification engineering journey.*
 
 </div>
+
+
+# OUTPUT
+#<img width="1917" height="897" alt="Screenshot 2026-12-20 195713" src="https://github.com/user-attachments/assets/3833da39-8f55-420d-a11a-00580519cc42" />
+# <img width="1886" height="752" alt="Screenshot 2026-12-20 183825" src="https://github.com/user-attachments/assets/8d809139-2b8a-4161-bb86-391a7bf202bd" />
+
+
