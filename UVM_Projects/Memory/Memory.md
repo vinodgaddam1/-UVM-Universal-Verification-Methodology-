@@ -193,4 +193,13 @@ Potential extensions to the current environment:
  <img width="1758" height="755" alt="Screenshot 2026-12-20 203759" src="https://github.com/user-attachments/assets/10804a54-91b1-419f-be66-f75da6f41701" />
 <img width="1225" height="67" alt="Screenshot 2026-12-20 203811" src="https://github.com/user-attachments/assets/da901fbe-9d26-4afa-a783-bb5290259c3e" />
 
+## Assertion
+
+# <img width="1906" height="502" alt="Screenshot 2026-12-21 190123" src="https://github.com/user-attachments/assets/9cdad2b0-17dc-44ae-a4e2-d59a90cfe1bf" />
+
+# <img width="1797" height="288" alt="Screenshot 2026-12-21 190214" src="https://github.com/user-attachments/assets/3eaf21e9-69b7-4cef-9036-781535ad3f8c" />
+
+# <img width="1888" height="318" alt="Screenshot 2026-12-21 190409" src="https://github.com/user-attachments/assets/b6e7578f-20d9-49ac-aedb-c804b496bceb" />
+
+# <img width="1892" height="306" alt="Screenshot 2026-12-21 190444" src="https://github.com/user-attachments/assets/394b491a-e738-496d-880f-c8909fddaf4b" />
 
