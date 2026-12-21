@@ -190,7 +190,7 @@ Potential extensions to the current environment:
 # OUTPUT
 # <img width="1917" height="897" alt="Screenshot 2026-12-20 195713" src="https://github.com/user-attachments/assets/3833da39-8f55-420d-a11a-00580519cc42" />
 # <img width="1886" height="752" alt="Screenshot 2026-12-20 183825" src="https://github.com/user-attachments/assets/8d809139-2b8a-4161-bb86-391a7bf202bd" />
-# <img width="1758" height="755" alt="Screenshot 2026-12-20 203759" src="https://github.com/user-attachments/assets/10804a54-91b1-419f-be66-f75da6f41701" />
+ <img width="1758" height="755" alt="Screenshot 2026-12-20 203759" src="https://github.com/user-attachments/assets/10804a54-91b1-419f-be66-f75da6f41701" />
 <img width="1225" height="67" alt="Screenshot 2026-12-20 203811" src="https://github.com/user-attachments/assets/da901fbe-9d26-4afa-a783-bb5290259c3e" />
 
 
