@@ -144,6 +144,7 @@ Currently implemented test scenarios:
 ├── 🔹 mem_agent.sv
 ├── 🔹 mem_env.sv
 ├── 🔹 mem_test.sv
+├── 🔹 mem_asser.sv
 │
 └── ⚙️ run.do
 ```
