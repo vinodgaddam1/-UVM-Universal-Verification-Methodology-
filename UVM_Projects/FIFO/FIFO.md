@@ -231,6 +231,37 @@ Potential extensions to the current environment:
 
 ---
 
+## `10` — TEST_CASE_OUTPUTS
+
+# TEST_CASE_1: 10 writes and 10 reads 
+<img width="1900" height="815" alt="wr_tx_case_1" src="https://github.com/user-attachments/assets/6ff97f45-4205-4815-982e-2492a8ccd1f2" />
+
+
+# TEST_CASE_2: 10 writes with time delay and 10 reads without time delay
+<img width="1888" height="797" alt="Screenshot 2026-12-25 200005" src="https://github.com/user-attachments/assets/6f70b499-6f82-4647-b71f-5aa46fb349f8" />
+
+# TEST_CASE_3: 10 writes without time delay and 10 reads with time delay
+<img width="1892" height="801" alt="Screenshot 2026-12-25 200115" src="https://github.com/user-attachments/assets/92db640b-0e68-438c-9577-f9c495d3bc7c" />
+
+# TEST_CASE_4: 10 writes with time delay and 10 reads with time delay
+<img width="1898" height="785" alt="image" src="https://github.com/user-attachments/assets/ae209926-e30c-4a91-8c8d-3d49085d9766" />
+
+# TEST_CASE_5: 10 writes and 10 reads are happend parallel
+<img width="1896" height="827" alt="image" src="https://github.com/user-attachments/assets/3bfc9d15-1401-43be-ab25-fd940219c400" />
+
+# TEST_CASE_6: 10 writes and 10 reads are happend parallel and also with time delay
+<img width="1892" height="813" alt="image" src="https://github.com/user-attachments/assets/476082bc-b42e-45a4-8b28-49f66d985b41" />
+
+
+
+
+
+
+
+
+
+
+
 <div align="center">
 
 ### ⚡ VERIFYING DATA INTEGRITY ACROSS CLOCK DOMAINS.
