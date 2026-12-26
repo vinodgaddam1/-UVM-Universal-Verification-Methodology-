@@ -252,12 +252,17 @@ Potential extensions to the current environment:
 # TEST_CASE_6: 10 writes and 10 reads are happend parallel and also with time delay
 <img width="1892" height="813" alt="image" src="https://github.com/user-attachments/assets/476082bc-b42e-45a4-8b28-49f66d985b41" />
 
+# TEST_CASE_7: 10 writes and 11 reads checking UNDERFLOW 
+<img width="1892" height="763" alt="image" src="https://github.com/user-attachments/assets/d0938221-6484-4a52-aa8d-eaf49da4680d" />
 
+# TEST_CASE_8: DEPTH+1 writes and 0 reads checking OVERFLOW
+<img width="1900" height="798" alt="image" src="https://github.com/user-attachments/assets/2d7781af-6790-4f7a-af1f-b935266e7fd5" />
 
+# TEST_CASE_9: DEPTH+10 writes and 0 reads checking FULL
+<img width="1895" height="785" alt="image" src="https://github.com/user-attachments/assets/47735240-a9f0-4337-b909-0ba8f0ae6bb3" />
 
-
-
-
+# TEST_CASE_10: 0 writes and 10 reads checking EMPTY
+<img width="1892" height="793" alt="image" src="https://github.com/user-attachments/assets/f7a7e05e-cec1-472d-9780-87bccf9839e4" />
 
 
 
