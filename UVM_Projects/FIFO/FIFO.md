@@ -271,6 +271,32 @@ Potential extensions to the current environment:
 <img width="1908" height="906" alt="image" src="https://github.com/user-attachments/assets/c5fcbaf3-4887-4c3a-b98d-f47b13e95f59" />
 
 
+# Assertions
+<img width="1880" height="277" alt="image" src="https://github.com/user-attachments/assets/544b18d5-6d94-4f08-b130-1807ce2654d5" />
+<img width="1793" height="228" alt="image" src="https://github.com/user-attachments/assets/5a199598-6856-4396-9a96-692864e54b6f" />
+<img width="1797" height="163" alt="image" src="https://github.com/user-attachments/assets/1a308e99-87a9-446a-8458-51d4905f9377" />
+<img width="1787" height="133" alt="image" src="https://github.com/user-attachments/assets/bd661e14-7cc9-4154-9ccd-3de52585651a" />
+<img width="1803" height="211" alt="image" src="https://github.com/user-attachments/assets/c726cdf1-12f8-42d3-8f63-d6e3ca8041d8" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div align="center">
 
 ### ⚡ VERIFYING DATA INTEGRITY ACROSS CLOCK DOMAINS.
