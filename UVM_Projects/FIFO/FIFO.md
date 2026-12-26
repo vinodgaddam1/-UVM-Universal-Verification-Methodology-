@@ -264,7 +264,10 @@ Potential extensions to the current environment:
 # TEST_CASE_10: 0 writes and 10 reads checking EMPTY
 <img width="1892" height="793" alt="image" src="https://github.com/user-attachments/assets/f7a7e05e-cec1-472d-9780-87bccf9839e4" />
 
-
+# Final Covergroup
+<img width="1892" height="787" alt="image" src="https://github.com/user-attachments/assets/442d6809-4620-4f55-8f3b-60a856258c28" />
+# Code coverage
+<img width="1908" height="906" alt="image" src="https://github.com/user-attachments/assets/c5fcbaf3-4887-4c3a-b98d-f47b13e95f59" />
 
 
 <div align="center">
